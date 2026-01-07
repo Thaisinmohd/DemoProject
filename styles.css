@@ -1,9 +1,18 @@
 .p{
     color: rgb(167, 44, 54);
     text-align: center;
+    text-size-adjust: inherit;
     border: 2px solid rgb(148, 202, 172);   
 }
-h1{
+.h1{
     color: rgb(44, 167, 54);
     text-align: center;
+}
+.h2{
+    color: rgb(175, 62, 21);
+    text-align: center;
+    text-decoration: double;
+    background-color: antiquewhite;
+    border-bottom-left-radius: 1px;
+    border-top-right-radius: 1px;
 }
