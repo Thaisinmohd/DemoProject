@@ -1,2 +1,3 @@
 # THIS IS A README.md DESCRIPTION
-HII!!!
+HII!!!, Iam Thaisin .
+Pursuing B.Tech.
